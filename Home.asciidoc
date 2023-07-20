@@ -16,6 +16,7 @@ Lưu ý:
 - Máy tính chưa cập nhật driver
 
 - Không được trang bị card màn hình Intel
+
 Cách 2: chỉnh full màn hình laptop bằng Regedit
 Bước 1: Mở hộp thoại Run bằng cách sử dụng tổ hợp phím tắt "Windows + R" -> Gõ "regedit" vào khung tìm kiếm -> Chọn OK
 - Bước 2: Trong Registry Editor, bạn nhấn chọn theo đường dẫn sau: Computer > HKEY_LOCAL_MACHINE > SYSTEM > ControlSet001 > Control > GraphicsDrivers > Configuration
