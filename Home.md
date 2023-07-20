@@ -1,4 +1,5 @@
 **> CÁCH CHỈNH FULL MÀN HÌNH WINDOW**
+
 Cách 1: Chỉnh full màn hình bằng Intel Graphics
 Cách này có thể sử dụng trên cả máy tính cây hoặc laptop (máy tính xách tay), trên hệ điều hành Windows 7, 8 hoặc 10. Tất nhiên là với điều kiện máy tính của bạn phải sử dụng card màn hình Intel.
 
