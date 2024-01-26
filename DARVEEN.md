@@ -21,3 +21,6 @@ B2: Mở Windows setup
 ##  AUTORUN KHI CÓ NGUỒN CẤP
 Vào BIOS => advanced => Miscellaneous configuration => Restore AC power loss => power on => F10 để save.
 
+# VT-760A
+## INSTALL OS ANDROID
+
