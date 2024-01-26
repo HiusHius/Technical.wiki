@@ -2,6 +2,7 @@
 ## INSTALL OS WIN 10 PRO
 + Chuẩn bị USB (Win PE)
 + File download: [Tại đây>>](https://1drv.ms/f/s!Ao1SiVb1J2y4goZxFtez330f6uGYyQ?e=OMsseh)
+
 -Khởi động vào WIN PE
 B1: Mở MiniTool fomat ổ chứa win cũ và tiến hành cấu hình ổ như sau
 - UEFI(FAT 32) 100 MB EFI system partition
