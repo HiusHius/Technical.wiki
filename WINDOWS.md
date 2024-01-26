@@ -29,3 +29,7 @@ Bước 1: Mở hộp thoại Run bằng cách sử dụng tổ hợp phím tắ
 Bước 6: Tiếp tục lặp lại tương tự với các nhánh còn lại (danh sách nhánh được hiển thị ở Bước 3)
 
 Bước 7: Reset lại máy và mở ứng dụng, chúng đã có thể hiển thị full màn hình như bạn mong muốn
+
+
+## SỬA LỖI KHÔNG UPDATE ĐƯỢC TRÊN WIN 7
+Ở trên win 7 thường chúng ta hay gặp lỗi KB3138612 không update được win dẫn tới một số lỗi không Activation key win  7 được, để khắc phục lỗi này chúng ta cần cài bản vã lỗi win 7 [Download](https://www.catalog.update.microsoft.com/Search.aspx?q=KB3138612)
