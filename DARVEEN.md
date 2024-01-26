@@ -11,6 +11,7 @@ B1: Mở MiniTool fomat ổ chứa win cũ và tiến hành cấu hình ổ như
 - RECOVERY (NTFS) 500 MB Recovery Environment 
 - Data (NTFS) full 
 => Apply
+
 B2: Mở Windows setup
 - ở mục select location of windows installtion files chọn file .wim
 - ở mục select location of the boot drive chọn phân vùng UEFI trên tablet
