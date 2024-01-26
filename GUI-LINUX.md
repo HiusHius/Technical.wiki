@@ -1,4 +1,5 @@
-# Ưu tiên kết nối mạng trong linux/ ubuntu
+# ƯU TIÊN KẾT NỐI MẠNG TRONG LINUX/UBUNTU
+
 Sử dụng toolifmetric:
 - Chạy lệnh sudo apt install ifmetric => route -n
 Hiện bảng hệ thống mạng trên máy.
