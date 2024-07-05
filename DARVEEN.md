@@ -31,6 +31,7 @@ Nếu không format được theo chuẩn Fat32, bạn hãy sử dụng tool đ�
 4. Khởi động tablet nhấn F7 liên tục khi khởi động máy để vào chế đôn boot mode chọn chuẩn UEFI: USB nhấn Enter để tiến hành flash.
 
 ![image](https://github.com/HiusHius/Technical/assets/139254284/badec8ac-d266-4867-9461-6f77349b3490)
+
 5.Chờ máy flash luôn để máy có dung lượng pin lớn hơn 10% máy sẽ tự khởi động lại khi hoàn tất flash.
 
 ![image](https://github.com/HiusHius/Technical/assets/139254284/21723cee-406e-4f5f-835d-540da7367ff9)
