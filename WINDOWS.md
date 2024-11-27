@@ -33,5 +33,11 @@ Bước 7: Reset lại máy và mở ứng dụng, chúng đã có thể hiển 
 
 # SỬA LỖI KHÔNG UPDATE ĐƯỢC TRÊN WIN 7
 - Ở trên win 7 thường chúng ta hay gặp lỗi KB3138612 không update được win dẫn tới một số lỗi không Activation key win  7 được, để khắc phục lỗi này chúng ta cần cài bản vã lỗi win 7 [Download](https://www.catalog.update.microsoft.com/Search.aspx?q=KB3138612)
+# Windows 10 Activation Error 0xc0ea000a
+1, Mở powershell với quyền administrator
+2, Nhập lệnh sau
+ slmgr -ipk <key win>
+3, cuối cùng nhập lệnh 
+slmgr -ato
 
 
