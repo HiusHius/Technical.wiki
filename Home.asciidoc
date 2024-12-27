@@ -1,1 +1,11 @@
-SOP
+
+Tài liệu kỹ thuật
+Tác giả: Henry Nguyễn
+
+Tài liệu này được soạn thảo bởi Henry Nguyễn với mong muốn cung cấp thông tin và kiến thức hữu ích đến cộng đồng. Tuy nhiên, do giới hạn về thời gian và khả năng, nội dung trong tài liệu có thể vẫn còn một số điểm chưa chính xác hoặc chưa được diễn đạt một cách hoàn chỉnh.
+
+Rất mong nhận được những ý kiến đóng góp, bổ sung và phản hồi từ các bạn để mình có thể cải thiện và hoàn thiện tài liệu này tốt hơn trong tương lai. Sự góp ý của mọi người không chỉ giúp nâng cao chất lượng tài liệu mà còn là động lực lớn để mình tiếp tục học hỏi và phát triển.
+
+Xin chân thành cảm ơn sự ủng hộ và đồng hành của các bạn!     
+![image](https://github.com/user-attachments/assets/208016a1-a9f1-4623-83a6-9229aa19281d)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
