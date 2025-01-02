@@ -37,5 +37,12 @@ Bước 7: Reset lại máy và mở ứng dụng, chúng đã có thể hiển 
 * Mở powershell với quyền administrator
 * Nhập lệnh sau: slmgr -ipk key win
 * cuối cùng nhập lệnh: lmgr -ato
-
+# AUTO RUN ỨNG DỤNG KHI MỞ MÁY
+Mở thư mục Startup:
+Nhấn Win + R, gõ shell:startup và nhấn Enter.
+Thư mục Startup sẽ mở ra.
+Thêm ứng dụng:
+Tìm file chạy của ứng dụng (thường là .exe).
+Copy shortcut của file đó (không copy file gốc).
+Dán shortcut vào thư mục Startup.
 
