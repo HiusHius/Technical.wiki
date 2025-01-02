@@ -38,7 +38,7 @@ Bước 7: Reset lại máy và mở ứng dụng, chúng đã có thể hiển 
 * Nhập lệnh sau: slmgr -ipk key win
 * cuối cùng nhập lệnh: lmgr -ato
 # AUTO RUN ỨNG DỤNG KHI MỞ MÁY
-Cách 1: Thêm vào thư mục Startup
+## Cách 1: Thêm vào thư mục Startup
 Mở thư mục Startup:
 Nhấn Win + R, gõ shell:startup và nhấn Enter.
 Thư mục Startup sẽ mở ra.
@@ -46,7 +46,7 @@ Thêm ứng dụng:
 Tìm file chạy của ứng dụng (thường là .exe).
 Copy shortcut của file đó (không copy file gốc).
 Dán shortcut vào thư mục Startup.
-Cách 2: Sử dụng Task Scheduler
+## Cách 2: Sử dụng Task Scheduler
 Mở Task Scheduler:
 Nhấn Win + S, gõ Task Scheduler và mở ứng dụng.
 Tạo Task mới:
@@ -62,7 +62,7 @@ Nhấn New, chọn Start a program.
 Chọn đường dẫn đến file chạy của ứng dụng (.exe).
 Lưu Task:
 Nhấn OK, nhập mật khẩu (nếu cần).
-Cách 3: Sử dụng Registry Editor
+## Cách 3: Sử dụng Registry Editor
 Lưu ý: Phương pháp này yêu cầu cẩn thận vì chỉnh sửa Registry có thể ảnh hưởng đến hệ thống.
 
 Mở Registry Editor:
@@ -76,7 +76,7 @@ Thêm mục khởi động:
 Nhấp chuột phải vào khoảng trống, chọn New > String Value.
 Đặt tên cho mục (VD: MyApp).
 Nhấp đúp vào mục vừa tạo, nhập đường dẫn đầy đủ đến file chạy của ứng dụng.
-Cách 4: Sử dụng tùy chọn trong ứng dụng
+## Cách 4: Sử dụng tùy chọn trong ứng dụng
 Một số ứng dụng có tùy chọn tự động khởi động khi mở máy.
 Kiểm tra trong phần Settings hoặc Preferences của ứng dụng và bật tùy chọn như "Run on startup" hoặc "Launch at boot".
 Kiểm tra lại
